@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "824049410237",
+    "project_id": "alert-now-v2-app",
+    "storage_bucket": "alert-now-v2-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:824049410237:android:3d189fcac1efedf69217d4",
+        "android_client_info": {
+          "package_name": "com.cv2.alertnow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBigqIdlq0pzR-gVZG2CSd3_ldkRLDc1c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
